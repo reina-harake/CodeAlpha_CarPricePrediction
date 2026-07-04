@@ -1,6 +1,6 @@
 # Car Price Prediction
 
-**CodeAlpha Data Science Internship — Task 3**
+**Data Science Internship**
 
 A regression model that predicts used car selling prices based on features such as present price, age, mileage, fuel type, transmission type, and brand.
 
